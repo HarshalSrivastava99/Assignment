@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/HarshalSrivastava99/Assignment/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/HarshalSrivastava99/Assignment/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/HarshalSrivastava99/Assignment/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/HarshalSrivastava99/Assignment/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HarshalSrivastava99/Assignment/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/HarshalSrivastava99/Assignment/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/HarshalSrivastava99/Assignment/tree/master/0049-group-anagrams) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/HarshalSrivastava99/Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/HarshalSrivastava99/Assignment/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/HarshalSrivastava99/Assignment/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/HarshalSrivastava99/Assignment/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HarshalSrivastava99/Assignment/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/HarshalSrivastava99/Assignment/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/HarshalSrivastava99/Assignment/tree/master/0075-sort-colors) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/HarshalSrivastava99/Assignment/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/HarshalSrivastava99/Assignment/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/HarshalSrivastava99/Assignment/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/HarshalSrivastava99/Assignment/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/HarshalSrivastava99/Assignment/tree/master/0075-sort-colors) |
