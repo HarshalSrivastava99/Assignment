@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/HarshalSrivastava99/Assignment/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/HarshalSrivastava99/Assignment/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/HarshalSrivastava99/Assignment/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/HarshalSrivastava99/Assignment/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/HarshalSrivastava99/Assignment/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/HarshalSrivastava99/Assignment/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/HarshalSrivastava99/Assignment/tree/master/0056-merge-intervals) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/HarshalSrivastava99/Assignment/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/HarshalSrivastava99/Assignment/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/HarshalSrivastava99/Assignment/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/HarshalSrivastava99/Assignment/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/HarshalSrivastava99/Assignment/tree/master/0088-merge-sorted-array) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/HarshalSrivastava99/Assignment/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/HarshalSrivastava99/Assignment/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/HarshalSrivastava99/Assignment/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/HarshalSrivastava99/Assignment/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0142-linked-list-cycle-ii) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HarshalSrivastava99/Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/HarshalSrivastava99/Assignment/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/HarshalSrivastava99/Assignment/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/HarshalSrivastava99/Assignment/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/HarshalSrivastava99/Assignment/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/HarshalSrivastava99/Assignment/tree/master/0344-reverse-string) |
