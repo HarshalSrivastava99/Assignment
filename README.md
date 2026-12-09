@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/HarshalSrivastava99/Assignment/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HarshalSrivastava99/Assignment/tree/master/0342-power-of-four) |
 | [0390-elimination-game](https://github.com/HarshalSrivastava99/Assignment/tree/master/0390-elimination-game) |
+| [0400-nth-digit](https://github.com/HarshalSrivastava99/Assignment/tree/master/0400-nth-digit) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/HarshalSrivastava99/Assignment/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/HarshalSrivastava99/Assignment/tree/master/0633-sum-of-square-numbers) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/HarshalSrivastava99/Assignment/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/HarshalSrivastava99/Assignment/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0400-nth-digit](https://github.com/HarshalSrivastava99/Assignment/tree/master/0400-nth-digit) |
 | [0633-sum-of-square-numbers](https://github.com/HarshalSrivastava99/Assignment/tree/master/0633-sum-of-square-numbers) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/HarshalSrivastava99/Assignment/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## String
