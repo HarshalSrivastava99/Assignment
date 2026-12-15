@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/HarshalSrivastava99/Assignment/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HarshalSrivastava99/Assignment/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/HarshalSrivastava99/Assignment/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/HarshalSrivastava99/Assignment/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/HarshalSrivastava99/Assignment/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/HarshalSrivastava99/Assignment/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/HarshalSrivastava99/Assignment/tree/master/0326-power-of-three) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/HarshalSrivastava99/Assignment/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/HarshalSrivastava99/Assignment/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/HarshalSrivastava99/Assignment/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/HarshalSrivastava99/Assignment/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/HarshalSrivastava99/Assignment/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HarshalSrivastava99/Assignment/tree/master/0342-power-of-four) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/HarshalSrivastava99/Assignment/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/HarshalSrivastava99/Assignment/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/HarshalSrivastava99/Assignment/tree/master/0125-valid-palindrome) |
+| [0224-basic-calculator](https://github.com/HarshalSrivastava99/Assignment/tree/master/0224-basic-calculator) |
 | [0344-reverse-string](https://github.com/HarshalSrivastava99/Assignment/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/HarshalSrivastava99/Assignment/tree/master/0387-first-unique-character-in-a-string) |
 | [0649-dota2-senate](https://github.com/HarshalSrivastava99/Assignment/tree/master/0649-dota2-senate) |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/HarshalSrivastava99/Assignment/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HarshalSrivastava99/Assignment/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/HarshalSrivastava99/Assignment/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/HarshalSrivastava99/Assignment/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/HarshalSrivastava99/Assignment/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/HarshalSrivastava99/Assignment/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/HarshalSrivastava99/Assignment/tree/master/0496-next-greater-element-i) |
