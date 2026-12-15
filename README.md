@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/HarshalSrivastava99/Assignment/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/HarshalSrivastava99/Assignment/tree/master/0643-maximum-average-subarray-i) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/HarshalSrivastava99/Assignment/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0682-baseball-game](https://github.com/HarshalSrivastava99/Assignment/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/HarshalSrivastava99/Assignment/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/HarshalSrivastava99/Assignment/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/HarshalSrivastava99/Assignment/tree/master/0766-toeplitz-matrix) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/HarshalSrivastava99/Assignment/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/HarshalSrivastava99/Assignment/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/HarshalSrivastava99/Assignment/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/HarshalSrivastava99/Assignment/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/HarshalSrivastava99/Assignment/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/HarshalSrivastava99/Assignment/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/HarshalSrivastava99/Assignment/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/HarshalSrivastava99/Assignment/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/HarshalSrivastava99/Assignment/tree/master/0735-asteroid-collision) |
 | [1688-count-of-matches-in-tournament](https://github.com/HarshalSrivastava99/Assignment/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/HarshalSrivastava99/Assignment/tree/master/1929-concatenation-of-array) |
