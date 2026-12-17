@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/HarshalSrivastava99/Assignment/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/HarshalSrivastava99/Assignment/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/HarshalSrivastava99/Assignment/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HarshalSrivastava99/Assignment/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HarshalSrivastava99/Assignment/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/HarshalSrivastava99/Assignment/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/HarshalSrivastava99/Assignment/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/HarshalSrivastava99/Assignment/tree/master/0342-power-of-four) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/HarshalSrivastava99/Assignment/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/HarshalSrivastava99/Assignment/tree/master/0090-subsets-ii) |
 ## Prefix Sum
 |  |
 | ------- |
