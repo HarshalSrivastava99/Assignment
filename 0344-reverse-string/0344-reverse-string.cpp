@@ -1,19 +1,18 @@
 class Solution {
 public:
     void reverseString(vector<char>& s) {
-        stack<char>st;
-        for(int i=0;i<s.size();i++)
+        solve(s,0,s.size()-1);
+    }
+    void solve(vector<char>&s, int left,int right){
+        //base case
+        if(left>=right)
         {
-            st.push(s[i]);
-
+            return;
         }
-        int i=0;
-        while(!st.empty())
-        {
-            s[i]=st.top();
-            i++;
-            st.pop();
-        }
+        //swap characters
+        swap(s[left],s[right]);
+        //recursive call
+        solve(s,left+1,right-1);
         
     }
 };
